@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# local artifacts
+artifacts/
+
+# local data files
+waze_dataset.csv
+data/*.csv
+!data/README.md
