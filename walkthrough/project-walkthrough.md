@@ -51,7 +51,11 @@ I kept the Google PACE idea, but I rebuilt the project in a more portfolio-frien
 
 ## 4. Code setup
 
-The notebook supports Colab upload and local fallback to `waze_dataset.csv`.
+The notebook is the main rerun path in this repo.
+
+It supports Colab upload and local fallback to `waze_dataset.csv`.
+
+For the local fallback, place `waze_dataset.csv` in the repo root so it can be read as `waze_dataset.csv`.
 
 Selected code from the project:
 
@@ -68,7 +72,7 @@ except Exception:
 
 Main files:
 - [Notebook](../scripts/01_waze-portfolio-notebook.ipynb)
-- [Script](../scripts/02_waze-portfolio-script.py)
+- [Script](../scripts/02_waze-portfolio-script.py) companion mirror exported from the notebook workflow
 
 ## 5. Data quality check
 
@@ -129,6 +133,8 @@ Main result:
 ## 9. Threshold tuning
 
 I tuned the CatBoost threshold because the project use case cared about recall for churn targeting.
+
+I selected that threshold from validation trade-offs, favoring stronger recall while keeping precision at or above 0.30.
 
 ![Threshold search](../outputs/figures/07-catboost-threshold-search.png)
 
@@ -206,6 +212,8 @@ I personally rebuilt:
 - [Portfolio report PDF](../reports/waze-user-churn-portfolio-report.pdf)
 - [Executive summary image](../outputs/figures/13-waze-executive-summary.png)
 
+The checked-in figures in `outputs/figures/` are preserved portfolio visuals for this public repo.
+
 ![Executive summary](../outputs/figures/13-waze-executive-summary.png)
 
 ## 15. Conclusion
@@ -221,3 +229,5 @@ It shows:
 - SHAP explainability
 
 For business use, I would treat the final model as a ranking and targeting tool, not a fully automated churn decision engine.
+
+Local reruns may also create gitignored files in `artifacts/`, such as saved model objects and a small metadata file.

@@ -81,8 +81,11 @@ The project also showed that:
 - Logistic Regression stayed the better-calibrated benchmark
 - CatBoost was useful for nonlinear comparison and SHAP explainability
 - threshold tuning improved recall for churn-targeting use cases, but reduced accuracy and precision
+- the tuned CatBoost threshold was selected from validation trade-offs, favoring recall while keeping precision at or above 0.30
 
 ## Selected visuals
+
+These are selected checked-in portfolio visuals preserved in `outputs/figures/`.
 
 ### Executive summary
 ![Executive summary](outputs/figures/13-waze-executive-summary.png)
@@ -108,10 +111,10 @@ The project also showed that:
   Final portfolio report PDF
 
 - [`scripts/01_waze-portfolio-notebook.ipynb`](scripts/01_waze-portfolio-notebook.ipynb)  
-  Main notebook version
+  Main notebook version and primary rerun path for this repo
 
 - [`scripts/02_waze-portfolio-script.py`](scripts/02_waze-portfolio-script.py)  
-  Python script mirror of the notebook workflow
+  Exported notebook mirror kept as a companion code view
 
 - [`walkthrough/project-walkthrough.md`](walkthrough/project-walkthrough.md)  
   Short guided project tour
@@ -121,6 +124,12 @@ The project also showed that:
 
 - [`data/README.md`](data/README.md)  
   Dataset note and public data handling note
+
+## Rerun note
+
+If you want to rerun the project, start with the notebook and your own local copy of `waze_dataset.csv`.
+
+Local reruns may also create gitignored files in `artifacts/`, such as saved model objects and a small metadata file.
 
 ## Contribution note
 

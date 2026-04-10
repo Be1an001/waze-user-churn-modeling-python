@@ -1,6 +1,10 @@
 # Outputs and Figure Gallery
 
-This folder keeps the selected output figures used in the public portfolio version of the project.
+This folder keeps selected checked-in figures used in the public portfolio version of the project.
+
+These are preserved supporting visuals for the repo. They are not meant to imply that every PNG in this folder is re-exported by the current notebook or script on every local rerun.
+
+Local reruns may also create separate gitignored files in `artifacts/`, such as saved model objects and a small metadata file.
 
 ## Executive summary
 

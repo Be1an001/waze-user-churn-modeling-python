@@ -31,10 +31,12 @@ If you have access to the course dataset, keep the file name as:
 
 ## How the code reads the data
 
-The notebook and script support two simple ways:
+The main notebook supports two simple ways:
 
 1. **Colab upload**
 2. **Local fallback** to a file named `waze_dataset.csv`
+
+For the local fallback, place `waze_dataset.csv` in the repo root so the notebook can read it as `waze_dataset.csv`.
 
 ## Raw columns in the dataset
 
@@ -62,4 +64,4 @@ The original raw dataset has 13 columns:
 
 ## Reproduction note
 
-If you want to rerun this project yourself, use your own local copy of `waze_dataset.csv` from the course materials and follow the notebook loading step.
+If you want to rerun this project yourself, use your own local copy of `waze_dataset.csv` from the course materials, place it in the repo root, and follow the notebook loading step.
