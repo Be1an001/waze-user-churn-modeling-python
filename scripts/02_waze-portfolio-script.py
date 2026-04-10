@@ -24,8 +24,8 @@ Main upgrades in this version:
 The dataset uses the synthetic Waze dataset from the Google Advanced Data Analytics learning project and is presented here as an educational portfolio rewrite.
 """
 
-# Install modeling and explainability packages for Colab
-!pip -q install xgboost lightgbm catboost shap
+# Exported notebook mirror; use the notebook as the main rerun artifact.
+# Install modeling and explainability packages in the notebook environment if needed.
 
 # Import libraries, set display options, and detect runtime hardware
 import io
@@ -40,6 +40,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+from IPython.display import display
 
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
