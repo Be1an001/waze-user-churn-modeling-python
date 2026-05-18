@@ -1,42 +1,58 @@
 # Scripts
 
-This folder keeps the original code files used for the public portfolio version of the project.
+This folder contains the main analysis files for the Waze churn modeling portfolio project.
 
 ## Files
 
 - [01_waze-portfolio-notebook.ipynb](01_waze-portfolio-notebook.ipynb)  
-  Main notebook version and primary rerun path. This is the easiest file to read if you want the full step-by-step workflow.
+  Main notebook version and primary review path. It contains the step-by-step workflow and executed outputs.
 
 - [02_waze-portfolio-script.py](02_waze-portfolio-script.py)  
-  Python script mirror exported from the notebook workflow. I keep it here as a companion code view, not as the main local rerun path.
+  Exported Python script mirror of the notebook workflow. It is useful as a readable code view, but the notebook is the main artifact.
 
-## Which file to read first
+## Recommended Review Order
 
-If you are a recruiter, interviewer, or GitHub visitor, I recommend reading these in this order:
+For a quick project review, start with:
 
-1. [Project walkthrough](../walkthrough/project-walkthrough.md)
-2. [Portfolio report PDF](../reports/waze-user-churn-portfolio-report.pdf)
-3. [Notebook](01_waze-portfolio-notebook.ipynb)
-4. [Python script](02_waze-portfolio-script.py)
+1. [Project README](../README.md)
+2. [Project walkthrough](../walkthrough/project-walkthrough.md)
+3. [Portfolio report PDF](../reports/waze-user-churn-portfolio-report.pdf)
+4. [Notebook](01_waze-portfolio-notebook.ipynb)
+5. [Python script](02_waze-portfolio-script.py)
 
-## Data loading note
+## What the Notebook Covers
 
-The project uses a file named `waze_dataset.csv`.
+The notebook covers:
 
-In the code, the dataset is read by:
-- Colab upload
-- or local fallback to `waze_dataset.csv`
+- data loading from Colab upload or local CSV fallback
+- missing-value, duplicate, and label checks
+- dropping rows with missing target labels
+- churn-related feature engineering
+- stratified train / validation / test split
+- Logistic Regression, Random Forest, XGBoost, LightGBM, and CatBoost comparison
+- calibration review
+- CatBoost threshold tuning
+- CatBoost feature importance and SHAP explanation
+- local artifact export on rerun
 
-For the local fallback, place `waze_dataset.csv` in the repo root so it can be read as `waze_dataset.csv`.
+## Data Loading Note
+
+The project expects a file named `waze_dataset.csv`.
+
+The raw CSV is not included in this repository. To rerun the notebook, use your own course-provided copy of the dataset and place it in the repository root, or upload it through Colab when prompted.
 
 See the full data note here:
 
-- [Data note](../data/README.md)
+- [Data README](../data/README.md)
 
 ## Environment
 
-Main packages used in this project are listed in:
+Main package names are listed in:
 
 - [requirements.txt](../requirements.txt)
 
-Local reruns may also create gitignored files in `artifacts/`, such as saved model objects and a small metadata file.
+The requirements file does not pin package versions, so exact rerun behavior may depend on the local environment.
+
+## Generated Artifacts
+
+Local reruns may create gitignored files in `artifacts/`, such as saved model objects and a small metadata file. These files are not committed in the public repository.
